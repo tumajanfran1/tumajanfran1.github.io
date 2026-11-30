@@ -115,6 +115,7 @@
       <ul>
         <li><a href="#education">Education</a></li>
         <li><a href="#experience">Experience</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
         <li><a href="#additional">Additional Info</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -152,6 +153,7 @@
       <a class="tile" href="#citi"><span class="k">Experience</span><span class="v">Citi &ndash; M&amp;A</span><span class="s">New York &middot; 2026</span></a>
       <a class="tile" href="#kearney"><span class="k">Experience</span><span class="v">Kearney</span><span class="s">Dubai &middot; 2023&ndash;2025</span></a>
       <a class="tile" href="#pwc"><span class="k">Experience</span><span class="v">PwC</span><span class="s">Dubai &middot; 2021&ndash;2023</span></a>
+      <a class="tile" href="#portfolio"><span class="k">Portfolio</span><span class="v">Amadeus Pitch</span><span class="s">Pershing Square Challenge</span></a>
       <a class="tile" href="#additional"><span class="k">More</span><span class="v">Additional Info</span><span class="s">Languages &amp; interests</span></a>
     </div>
 
@@ -260,6 +262,18 @@
       </article>
     </section>
 
+    <!-- PORTFOLIO -->
+    <section id="portfolio" aria-labelledby="portfolio-h">
+      <h2 class="section-title" id="portfolio-h">Portfolio</h2>
+      <article class="card">
+        <div class="card-head">
+          <h3>Amadeus Stock Competition Pitch</h3>
+          <div class="meta"><span>Pershing Square Challenge</span></div>
+        </div>
+        <p class="detail">Stock pitch prepared for the Pershing Square Challenge.</p>
+      </article>
+    </section>
+
     <!-- ADDITIONAL INFORMATION -->
     <section id="additional" aria-labelledby="additional-h">
       <h2 class="section-title" id="additional-h">Additional Information</h2>
@@ -305,7 +319,7 @@
           }
         });
       }, { rootMargin: '-40% 0px -55% 0px' });
-      ['education', 'experience', 'additional'].forEach(function (id) {
+      ['education', 'experience', 'portfolio', 'additional'].forEach(function (id) {
         var el = document.getElementById(id);
         if (el) obs.observe(el);
       });
